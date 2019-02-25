@@ -1,105 +1,107 @@
-(1)プログラミング言語
-JavaScript
-Python:  https://github.com/vinta/awesome-python#awesome-python
-C#
-Dart
-C++
-Golang
-HTML/CSS
-PHP
-Java
-R
-Solidity
+(1)プログラミング言語</br>
+JavaScript</br>
+Python:  https://github.com/vinta/awesome-python#awesome-python</br>
+C#</br>
+Dart</br>
+C++</br>
+Golang</br>
+HTML/CSS</br>
+PHP</br>
+Java</br>
+R</br>
+Solidity</br>
 
-(２)フレームワーク等
-Angular
-React
-JQuery
-Flutter
-Flask
-Django
-Node Js
-Express
-Ionic
-Jekyll
-TensorFlow
-PyTorch
+(２)フレームワーク等</br>
+Angular</br>
+React</br>
+JQuery</br>
+Flutter</br>
+Flask</br>
+Django</br>
+Node Js</br>
+Express</br>
+Ionic</br>
+Jekyll</br>
+TensorFlow</br>
+PyTorch</br>
+</br>
+(3) データベース</br>
+MySQL</br>
+SQLite</br>
+Dynamo</br>
+Neo4J</br>
+Graph QL</br>
+Neptune</br>
+</br>
+</br>
+(4) サーバー</br>
+AWS EC2, S3</br>
+ロリポップ</br>
+Linode</br>
+Hostinger</br>
+WHMCS </br>
+CPanel</br>
 
-(3) データベース
-MySQL
-SQLite
-Dynamo
-Neo4J
-Graph QL
-Neptune
+(5) AWS サービス</br>
+Lambda</br>
+Cognito</br>
+ROS</br>
+Connect</br>
+Blockchain</br>
 
-(4) サーバー
-AWS EC2, S3
-ロリポップ
-Linode
-Hostinger
-WHMCS 
-CPanel
+(6)Data Processing Tools</br>
+Google Data Studio</br>
+Plotly</br>
+MS Power Bi</br>
+Rapidminer</br>
 
-(5) AWS サービス
-Lambda
-Cognito
-ROS
-Connect
-Blockchain
-
-(6)Data Processing Tools
-Google Data Studio
-Plotly
-MS Power Bi
-Rapidminer
-
-(7) 3D modeling
-Blender
-3d Max
-Sculptris
-Zbrush
-Poser
-Houdini
-Marvelous Designer
-Marmoset Hexels
-3D Voxel
-
-(8) 2D modeling
-Piskel
-Moho
-Affinity Designer
-
-(9) UI design
-Adobe XD
-Wire Flow
-Sketch
-Mocks
-Flutter Studio
-
-(10)脚本
-Movie Draft
-Storyboard Fountain
-Scrivener
-Amazon StoryWriter
-Casuallity
-Dramatica
-
-(11) Audio
-Audacity
-Logic Pro
-FL studio
-Studio One
-Korg Gadget
-Abelton
-Rytmic
-
-(12) Game Engine
-Unity
-Unreal Engine
-Construct 2 and 3
-Cocos 2d-x
-Game Maker Studio
-Babylon Js
-GODOT
-A-Frame (VR)
+(7) 3D modeling</br>
+Blender</br>
+3d Max</br>
+Sculptris</br>
+Zbrush</br>
+Poser</br>
+Houdini</br>
+Marvelous Designer</br>
+Marmoset Hexels</br>
+3D Voxel</br>
+</br></br>
+(8) 2D modeling</br>
+Piskel</br>
+Moho</br>
+Affinity Designer</br>
+</br></br>
+(9) UI design</br>
+Adobe XD</br>
+Wire Flow</br>
+Sketch</br>
+Mocks</br>
+Flutter Studio</br>
+</br></br>
+(10)脚本</br>
+Movie Draft</br>
+Storyboard Fountain</br>
+Scrivener</br>
+Amazon StoryWriter</br>
+Casuallity</br>
+Dramatica</br>
+</br></br>
+(11) Audio</br>
+Audacity</br>
+Logic Pro</br>
+FL studio</br>
+Studio One</br>
+Korg Gadget</br>
+Abelton</br>
+Rytmic</br>
+</br></br>
+(12) Game Engine</br>
+Unity</br>
+Unreal Engine</br>
+Construct 2 and 3</br>
+Cocos 2d-x</br>
+Game Maker Studio</br>
+Babylon Js</br>
+GODOT</br>
+A-Frame (VR)</br>
+</br></br>
